@@ -1,0 +1,6 @@
+{
+  "name": "Veritas AI",
+  "description": "An AI-powered forensics platform to verify news truthfulness, check visual edits, and scan video deepfakes with real-time Google Search grounding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
